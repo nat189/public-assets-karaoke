@@ -2,5 +2,5 @@
   "versionCode": 63,
   "versionName": "3.0.9",
   "apkUrl": "https://github.com/nat189/public-assets-karaoke/releases/download/v3.0.9/Napat_Karaoke_Pro_v3.0.9.apk",
-  "notes": "• ปรับหน้าจอแจ้งเตือน Offline เป็น Native Android แท้ตามมาตรฐานความปลอดภัย\n• แก้ไขการเชื่อมเมื่อเน็ตหลุด พร้อมเชื่อมต่อให้อัตโนมัติเมื่อ Wi-Fi กลับมา\n• คงความลื่นไหลสำหรับ Android TV เหมือนเดิม"
+  "notes": "• เพิ่มการยืนยันตัวตนอัตโนมัติ เพื่อป้องกันคนนอกเข้าใช้งาน\n• รองรับ QR Code แบบมี Token ชั่วคราวสำหรับรีโมตมือถือ\n• คงความลื่นไหล 1080p บน Android TV และผ่าน Google Play Protect เหมือนเดิม"
 }
