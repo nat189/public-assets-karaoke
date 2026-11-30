@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "3.0.7",
-  "apkUrl": "https://github.com/nat189/public-assets-karaoke/releases/download/v3.0.7/Napat_Karaoke_Pro_v3.0.7.apk",
-  "notes": "• เพิ่มหน้าแจ้งเตือนสีเข้มเมื่อไม่มีอินเทอร์เน็ต พร้อมเชื่อมต่อให้อัตโนมัติเมื่อ Wi-Fi กลับมา\n• แก้ปัญหาแจ้งเตือนซ้อนกันขณะสลับเซิร์ฟเวอร์ และปรับปรุงความปลอดภัยในการเชื่อมต่อ\n• คงความลื่นไหลสำหรับ Android TV เหมือนเดิม"
+  "versionCode": 62,
+  "versionName": "3.0.8",
+  "apkUrl": "https://github.com/nat189/public-assets-karaoke/releases/download/v3.0.8/Napat_Karaoke_Pro_v3.0.8.apk",
+  "notes": "• ปรับหน้าจอแจ้งเตือน Offline เป็น Native Android แท้ และเข้มงวดการตรวจใบรับรอง SSL ตามมาตรฐานความปลอดภัย\n• ซ่อนลิงก์เซิร์ฟเวอร์เมื่อเน็ตหลุด พร้อมเชื่อมต่อให้อัตโนมัติเมื่อ Wi-Fi กลับมา\n• คงความลื่นไหลสำหรับ Android TV เหมือนเดิม"
 }
