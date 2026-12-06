@@ -1,0 +1,6 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/nat189/public-assets-karaoke/releases/download/v1.0.1/Napat_Karaoke_Free_v1.0.1.apk",
+  "notes": "• เพิ่มการยืนยันตัวตนอัตโนมัติ \n• รองรับ QR Code แบบมี Token สำหรับรีโมตมือถือ\n• คงความลื่นไหล 1080p บน Android TV และผ่าน Google Play Protect เหมือนเดิม"
+}
