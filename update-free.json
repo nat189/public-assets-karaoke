@@ -2,5 +2,5 @@
   "versionCode": 2,
   "versionName": "1.0.1",
   "apkUrl": "https://github.com/nat189/public-app/releases/download/v1.0.1/Napat_Karaoke_Free_v1.0.1.apk",
-  "notes": "• เพิ่มการยืนยันตัวตนอัตโนมัติ \n• รองรับ QR Code แบบมี Token สำหรับรีโมตมือถือ\n• คงความลื่นไหล 1080p บน Android TV และผ่าน Google Play Protect เหมือนเดิม"
+  "notes": "• รองรับรีโมต Android TV กดปุ่มขึ้น/ลง เพื่อเปิดและเลื่อนดูคิวเพลงบนหน้าจอทีวี\n• กดปุ่ม OK ที่เพลงในคิวเพื่อลัดคิวสลับไปเล่นทันที พร้อมอัปเดตคิวบนมือถือทุกเครื่องอัตโนมัติ\n• กดปุ่ม BACK เพื่อพับแถบคิว (และซ่อนแถบคิวอัตโนมัติเมื่อไม่ใช้งาน 7 วินาที)\n• คงความลื่นไหล 1080p บน Android TV และผ่าน Google Play Protect เหมือนเดิม"
 }
