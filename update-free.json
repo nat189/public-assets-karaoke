@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/nat189/public-app/releases/download/v1.0.3/Napat_Karaoke_Free_v1.0.3.apk",
-  "notes": "• ปิดหน้าจอขาวโลโก้ Play ยักษ์ของ Android WebView และเพิ่มระบบเล่นต่ออัตโนมัติหาก YouTube หยุดหรือสะดุดกลางเพลง\n• แสดง QR Code มุมขวาบนทุกครั้งที่กดเปิดคิวเพลง ให้คนมาทีหลังสแกนเข้าห้องได้เลยโดยไม่บังเนื้อร้อง\n• ปรับแถบชื่อเพลง (NOW PLAYING) และกล่องคิวเพลงให้โปร่งใสสวยงามขึ้น\n• รองรับการกดควบคุมคิวเพลงครบ 4 ทิศทาง (ขึ้น/ลง/ซ้าย/ขวา) รวมถึงปุ่ม Next/Prev บนจอและพวงมาลัยรถยนต์"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/nat189/public-app/releases/download/v1.0.4/Napat_Karaoke_Free_v1.0.4.apk",
+  "notes": "• ปรับแต่ง WebView ฝั่ง Android TV ให้เสถียรสูงสุดเทียบเท่าตัว Pro (ลื่นไหลทั้ง TCL Android TV, Mi Box และกล่อง Android Box)\n• แสดง QR Code มุมขวาบนทุกครั้งที่กดเปิดคิวเพลง พร้อมปรับแถบชื่อเพลงและคิวเพลงให้โปร่งใส ไม่บังเนื้อร้อง\n• รองรับการควบคุมคิวเพลงครบ 4 ทิศทาง (ขึ้น/ลง/ซ้าย/ขวา) รวมถึงปุ่ม Next/Prev บนจอและพวงมาลัยรถยนต์\n• คงความคมชัด 1080p และผ่าน Google Play Protect เหมือนเดิม"
 }
