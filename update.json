@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "3.0.9",
-  "apkUrl": "https://github.com/nat189/public-assets-karaoke/releases/download/v3.0.9/Napat_Karaoke_Pro_v3.0.9.apk",
-  "notes": "• เพิ่มการยืนยันตัวตนอัตโนมัติ \n• รองรับ QR Code แบบมี Token สำหรับรีโมตมือถือ\n• คงความลื่นไหล 1080p บน Android TV และผ่าน Google Play Protect เหมือนเดิม"
+  "versionCode": 64,
+  "versionName": "3.1.0",
+  "apkUrl": "https://github.com/nat189/public-assets-karaoke/releases/download/v3.1.0/Napat_Karaoke_Pro_v3.1.0.apk",
+  "notes": "• รองรับรีโมต Android TV ครบ 4 ทิศทาง (ขึ้น/ลง/ซ้าย/ขวา), กด OK เล่นเพลงที่เลือกทันที และกด BACK พับแถบคิว\n• รองรับปุ่ม Next/Prev บนจอและพวงมาลัยรถยนต์ (Android Head Unit)\n• แสดง QR Code มุมขวาบนทุกครั้งที่กดเปิดคิวเพลง พร้อมปรับแถบ NOW PLAYING และกล่องคิวให้โปร่งใส ไม่บังเนื้อร้อง\n• รองรับแท็บเล็ตแตะจอ 1 ทีเปิดคิว+QR และกดค้าง 1 วิเพื่อเล่นทันที (ทั้งแท็บเล็ตและรีโมตมือถือ)\n• คงความลื่นไหล 1080p บน TCL Android TV, Mi Box และผ่าน Google Play Protect เหมือนเดิม"
 }
